@@ -1,0 +1,2 @@
+POST_LIST_CACHE_KEY = "blog:posts:list"
+POST_LIST_CACHE_TIMEOUT = 60
